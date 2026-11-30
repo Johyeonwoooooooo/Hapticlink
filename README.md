@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.0.3/Hapticlink-Setup-1.0.3.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows%20%C2%B7%201.0.3-2f7bff?style=for-the-badge" alt="Download for Windows · 1.0.3" height="44"></a>
+  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.0.4/Hapticlink-Setup-1.0.4.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows%20%C2%B7%201.0.4-2f7bff?style=for-the-badge" alt="Download for Windows · 1.0.4" height="44"></a>
 </p>
 
 <p align="center">
-  <sub>Windows 10/11, 64-bit · 161 MB · not code-signed yet: on the "Windows protected your PC" screen choose <i>More info</i>, then <i>Run anyway</i> · <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases">all releases</a></sub>
+  <sub>Windows 10/11, 64-bit · 162 MB · not code-signed yet: on the "Windows protected your PC" screen choose <i>More info</i>, then <i>Run anyway</i> · <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases">all releases</a></sub>
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ Hapticlink is a Windows program for the DualSense controller. It does two things
 
 **It tells you whether a pad is healthy.** It is handy when you suspect stick drift, or after a repair. Simply follow what the screen asks, and it will tell you, part by part, whether each one is fine or faulty.
 
-Everything stays on your PC. Hapticlink sends nothing about you or your computer anywhere. It connects outside only when you ask it to update.
+Everything stays on your PC. Hapticlink sends nothing about you or your computer anywhere.
 
 ## Watch on YouTube
 
@@ -126,7 +126,7 @@ The overlay starts switched off, and is switched on from the About tab. It may n
 
 ## Let go of the pad, switch it off, pick which one
 
-![The About tab: the pad to use, powering off the connected pad, the overlay, updating](docs/en/about.png)
+![The About tab: the pad to use, powering off the connected pad, the overlay, updating, the new version notice](docs/en/about.png)
 
 - **Disconnect**: *Disconnect*, at the top of the window, makes Hapticlink let go of the pad. The pad stays on, as an ordinary Bluetooth pad. *Connect controller* takes it up again.
 - **Power off**: the About tab switches the connected pad off at once. No need to hold the PS button down after a game. Press the PS button to switch it back on.
@@ -186,6 +186,21 @@ Buttons light up, sticks tilt and triggers pull. Stand the pad up and the model 
 
 Battery level and charging state are always shown at the top. You can switch the interface between Korean and English.
 
+## New version notices, and light updates
+
+![The offer of a new version: what each version brings, and three buttons](docs/en/update-offer.png)
+
+Hapticlink tells you when a new version is out. With its window open, it shows what each version brings, in a line each; from the tray, Windows shows a notification. Nothing installs by itself.
+
+![An update going in, with a bar that fills](docs/en/update-progress.png)
+
+- **Only what changed**: instead of the installer (162 MB) again, an update downloads about 9 MB and replaces those files. Your settings are not touched.
+- **In the middle of a game too**: a version that changes only what the window shows goes in without closing the window or interrupting a game. The notice says so beforehand.
+- **Going back**: a version that does not start is put back to the one before, after 30 seconds. You can also pick an older version yourself, under *Update* on the About tab.
+- **No notices**: switch off *New version notice* on the About tab and Hapticlink does not look for new versions.
+
+This is how updates work from 1.0.4 on. Coming from 1.0.3 or earlier, the update is the installer.
+
 ## Install
 
 Please download the installer from the button at the top, or from [Releases](https://github.com/Johyeonwoooooooo/Hapticlink/releases), and run it.
@@ -194,7 +209,9 @@ Please download the installer from the button at the top, or from [Releases](htt
 - Windows may ask you to restart.
 - The first time it runs, Hapticlink asks which language to use and whether it should start with Windows. You can change both later.
 - The build is not code-signed yet. If you see the "Windows protected your PC" screen, please choose *More info*, then *Run anyway*.
+- When a new version is out, Hapticlink tells you: in its window if that is open, with a Windows notification if it is in the tray. Nothing installs until you say so, and the notice can be switched off on the About tab.
 - New versions come through *Update* on the About tab. It needs an internet connection and keeps your settings. You can go back to an older version there too.
+- An update downloads and replaces only the files that changed (about 9 MB). A version that changes only what the window shows goes in without interrupting a game. Windows asks once whether to allow the change.
 - Uninstalling also removes the drivers this installer put in. Drivers that were already on your PC are left untouched.
 
 ## Frequently asked questions
@@ -215,7 +232,7 @@ This can happen after using the cable directly. Just press the PS button and the
 No, they do not. They apply only while that tab is open, and a running game's own settings take priority.
 
 **Does it send anything to a server?**
-No, it does not. There are no accounts, no telemetry and no automatic update checks. It connects outside only when you press Update on the About tab, to get the list of versions and the installer from GitHub. The part that draws the screen is built so that it cannot even look up a host name.
+No, it does not. There are no accounts and no telemetry. It connects to GitHub in two cases: when it starts or its window opens, to ask whether a new version is out (once a day at most; this can be switched off on the About tab), and when you press Update, to get the list of versions and the installer. The part that draws the screen is built so that it cannot even look up a host name.
 
 ## Contact
 
