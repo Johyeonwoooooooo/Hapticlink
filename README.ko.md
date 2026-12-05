@@ -11,11 +11,16 @@
 </p>
 
 <p align="center">
+  <a href="https://iterion.app/hapticlink/"><img src="https://img.shields.io/badge/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-iterion.app%2Fhapticlink-2f7bff?style=for-the-badge" alt="웹사이트: iterion.app/hapticlink"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@hapticlink-official"><img src="https://img.shields.io/badge/YouTube-%40hapticlink--official-1b2233?style=for-the-badge" alt="Hapticlink 유튜브 채널"></a>
+</p>
+
+<p align="center">
   <sub>버그를 발견하셨거나 궁금한 점이 있으면 이슈나 이메일로 알려 주세요.</sub>
 </p>
 
 <p align="center">
-  <a href="mailto:hyunwoo02031@naver.com"><img src="https://img.shields.io/badge/Email-hyunwoo02031%40naver.com-2f7bff?style=for-the-badge" alt="이메일: hyunwoo02031@naver.com"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:contact@iterion.app"><img src="https://img.shields.io/badge/Email-contact%40iterion.app-2f7bff?style=for-the-badge" alt="이메일: contact@iterion.app"></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/Johyeonwoooooooo/Hapticlink/issues/new"><img src="https://img.shields.io/badge/GitHub-%EC%9D%B4%EC%8A%88%20%EB%82%A8%EA%B8%B0%EA%B8%B0-1b2233?style=for-the-badge" alt="GitHub에 이슈 남기기"></a>
 </p>
 
@@ -56,6 +61,8 @@ Hapticlink는 DualSense 컨트롤러를 위한 Windows 프로그램입니다. �
 </table>
 
 영상에는 한국어 음성과 한국어 자막이 들어 있습니다. 음성은 재생 화면의 설정에서 바꿀 수 있습니다.
+
+<a href="https://youtu.be/q0YBO-HR8os">기능을 1분에 훑어보는 영상</a>도 있습니다. 나머지 영상은 <a href="https://www.youtube.com/@hapticlink-official">Hapticlink 유튜브 채널</a>에서, 같은 소개는 웹사이트 <a href="https://iterion.app/hapticlink/">iterion.app/hapticlink</a>에서 볼 수 있습니다.
 
 ## 유선보다 평균 2 ms 앞선 입력
 
@@ -237,7 +244,7 @@ PC에서 유선 DualSense의 햅틱과 적응형 트리거를 지원하는 게�
 ## 문의
 
 <p>
-  <a href="mailto:hyunwoo02031@naver.com"><img src="https://img.shields.io/badge/Email-hyunwoo02031%40naver.com-2f7bff?style=for-the-badge" alt="이메일: hyunwoo02031@naver.com"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:contact@iterion.app"><img src="https://img.shields.io/badge/Email-contact%40iterion.app-2f7bff?style=for-the-badge" alt="이메일: contact@iterion.app"></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/Johyeonwoooooooo/Hapticlink/issues/new"><img src="https://img.shields.io/badge/GitHub-%EC%9D%B4%EC%8A%88%20%EB%82%A8%EA%B8%B0%EA%B8%B0-1b2233?style=for-the-badge" alt="GitHub에 이슈 남기기"></a>
 </p>
 

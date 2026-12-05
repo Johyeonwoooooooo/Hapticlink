@@ -11,11 +11,16 @@
 </p>
 
 <p align="center">
+  <a href="https://iterion.app/hapticlink/"><img src="https://img.shields.io/badge/Website-iterion.app%2Fhapticlink-2f7bff?style=for-the-badge" alt="Website: iterion.app/hapticlink"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@hapticlink-official"><img src="https://img.shields.io/badge/YouTube-%40hapticlink--official-1b2233?style=for-the-badge" alt="Hapticlink on YouTube"></a>
+</p>
+
+<p align="center">
   <sub>Found a bug, or have a question? Please open an issue or send an email.</sub>
 </p>
 
 <p align="center">
-  <a href="mailto:hyunwoo02031@naver.com"><img src="https://img.shields.io/badge/Email-hyunwoo02031%40naver.com-2f7bff?style=for-the-badge" alt="Email: hyunwoo02031@naver.com"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:contact@iterion.app"><img src="https://img.shields.io/badge/Email-contact%40iterion.app-2f7bff?style=for-the-badge" alt="Email: contact@iterion.app"></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/Johyeonwoooooooo/Hapticlink/issues/new"><img src="https://img.shields.io/badge/GitHub-Open%20an%20issue-1b2233?style=for-the-badge" alt="Open an issue on GitHub"></a>
 </p>
 
@@ -56,6 +61,8 @@ Everything stays on your PC. Hapticlink sends nothing about you or your computer
 </table>
 
 The videos are in English, with Korean audio and subtitles in English and Korean.
+
+More: <a href="https://youtu.be/q0YBO-HR8os">a one-minute tour of the features</a>, and everything else on the <a href="https://www.youtube.com/@hapticlink-official">Hapticlink YouTube channel</a>. The same overview is on the website at <a href="https://iterion.app/hapticlink/">iterion.app/hapticlink</a>.
 
 ## 2 ms ahead of the cable, on average
 
@@ -237,7 +244,7 @@ No, it does not. There are no accounts and no telemetry. It connects to GitHub i
 ## Contact
 
 <p>
-  <a href="mailto:hyunwoo02031@naver.com"><img src="https://img.shields.io/badge/Email-hyunwoo02031%40naver.com-2f7bff?style=for-the-badge" alt="Email: hyunwoo02031@naver.com"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:contact@iterion.app"><img src="https://img.shields.io/badge/Email-contact%40iterion.app-2f7bff?style=for-the-badge" alt="Email: contact@iterion.app"></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/Johyeonwoooooooo/Hapticlink/issues/new"><img src="https://img.shields.io/badge/GitHub-Open%20an%20issue-1b2233?style=for-the-badge" alt="Open an issue on GitHub"></a>
 </p>
 
