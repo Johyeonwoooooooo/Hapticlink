@@ -3,12 +3,44 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.0.4/Hapticlink-Setup-1.0.4.exe"><img src="https://img.shields.io/badge/Windows%EC%9A%A9%20%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0%20%C2%B7%201.0.4-2f7bff?style=for-the-badge" alt="Windows용 내려받기 · 1.0.4" height="44"></a>
+  <sub>언어를 선택하세요</sub>
+</p>
+
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/English-1b2233?style=for-the-badge" alt="English"></a>
+  <a href="README.ko.md"><img src="https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-2f7bff?style=for-the-badge" alt="한국어"></a>
+  <a href="README.ja.md"><img src="https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-1b2233?style=for-the-badge" alt="日本語"></a>
+  <a href="README.zh.md"><img src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1b2233?style=for-the-badge" alt="简体中文"></a>
+  <a href="README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-1b2233?style=for-the-badge" alt="Español"></a>
+  <a href="README.pt.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-1b2233?style=for-the-badge" alt="Português"></a>
+  <a href="README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-1b2233?style=for-the-badge" alt="Русский"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.1.0/Hapticlink-Setup-1.1.0.exe"><img src="https://img.shields.io/badge/Windows%EC%9A%A9%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C%20%C2%B7%201.1.0-2f7bff?style=for-the-badge" alt="Windows용 다운로드 · 1.1.0" height="44"></a>
 </p>
 
 <p align="center">
   <sub>Windows 10/11 64비트 · 162 MB · 아직 코드 서명 없음: "Windows의 PC 보호" 창에서 <i>추가 정보</i> → <i>실행</i> · <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases">모든 릴리스</a></sub>
 </p>
+
+<h1 align="center">Hapticlink</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-111111?style=flat-square" alt="Windows 10, 11">
+  <img src="https://img.shields.io/badge/%EC%98%A8%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4-%EC%99%B8%EB%B6%80%20%EC%A0%84%EC%86%A1%20%EC%97%86%EC%9D%8C-111111?style=flat-square" alt="온디바이스, 외부 전송 없음">
+  <img src="https://img.shields.io/badge/%EC%96%B8%EC%96%B4-English%20%C2%B7%20%ED%95%9C%EA%B5%AD%EC%96%B4%20%C2%B7%20%E6%97%A5%E6%9C%AC%E8%AA%9E%20%C2%B7%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%20%C2%B7%20Espa%C3%B1ol%20%C2%B7%20Portugu%C3%AAs%20%C2%B7%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-111111?style=flat-square" alt="English · 한국어 · 日本語 · 简体中文 · Español · Português · Русский">
+</p>
+
+---
+
+Hapticlink는 DualSense 컨트롤러를 위한 Windows 프로그램입니다. 두 가지 일을 합니다.
+
+**무선 패드를 게임에서 유선처럼 쓸 수 있게 해 줍니다.** 패드를 블루투스로 연결하고 Hapticlink를 켠 뒤 게임을 시작하면 됩니다. 햅틱 피드백, 적응형 트리거, 패드 스피커가 케이블도 동글도 없이 동작합니다.
+
+**패드가 멀쩡한지 알려 드립니다.** 스틱 쏠림이 의심될 때, 수리를 받은 뒤에 써 보세요. 화면의 안내를 따라 하면 부품별로 정상인지 이상인지 알 수 있습니다.
+
+모든 일은 내 PC 안에서 끝납니다. Hapticlink는 사용자와 컴퓨터에 관한 어떤 정보도 밖으로 보내지 않습니다.
 
 <p align="center">
   <a href="https://iterion.app/hapticlink/"><img src="https://img.shields.io/badge/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-iterion.app%2Fhapticlink-2f7bff?style=for-the-badge" alt="웹사이트: iterion.app/hapticlink"></a>&nbsp;&nbsp;&nbsp;&nbsp;
@@ -24,29 +56,6 @@
   <a href="https://github.com/Johyeonwoooooooo/Hapticlink/issues/new"><img src="https://img.shields.io/badge/GitHub-%EC%9D%B4%EC%8A%88%20%EB%82%A8%EA%B8%B0%EA%B8%B0-1b2233?style=for-the-badge" alt="GitHub에 이슈 남기기"></a>
 </p>
 
-<p align="center">
-  <a href="README.md"><img src="https://img.shields.io/badge/English-1b2233?style=for-the-badge" alt="English"></a>
-  <a href="README.ko.md"><img src="https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-2f7bff?style=for-the-badge" alt="한국어"></a>
-</p>
-
-<h1 align="center">Hapticlink</h1>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-111111?style=flat-square" alt="Windows 10, 11">
-  <img src="https://img.shields.io/badge/%EC%98%A8%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4-%EC%99%B8%EB%B6%80%20%EC%A0%84%EC%86%A1%20%EC%97%86%EC%9D%8C-111111?style=flat-square" alt="온디바이스, 외부 전송 없음">
-  <img src="https://img.shields.io/badge/%EC%96%B8%EC%96%B4-%ED%95%9C%EA%B5%AD%EC%96%B4%20%C2%B7%20English-111111?style=flat-square" alt="한국어, English">
-</p>
-
----
-
-Hapticlink는 DualSense 컨트롤러를 위한 Windows 프로그램입니다. 두 가지 일을 합니다.
-
-**무선 패드를 게임에서 유선처럼 쓸 수 있게 해 줍니다.** 패드를 블루투스로 연결하고 Hapticlink를 켠 뒤 게임을 시작하면 됩니다. 햅틱 피드백, 적응형 트리거, 패드 스피커가 케이블도 동글도 없이 동작합니다.
-
-**패드가 멀쩡한지 알려 드립니다.** 스틱 쏠림이 의심될 때, 수리를 받은 뒤에 써 보세요. 화면의 안내를 따라 하면 부품별로 정상인지 이상인지 알 수 있습니다.
-
-모든 일은 내 PC 안에서 끝납니다. Hapticlink는 사용자와 컴퓨터에 관한 어떤 정보도 밖으로 보내지 않습니다.
-
 ## 유튜브로 보기
 
 <table>
@@ -56,7 +65,7 @@ Hapticlink는 DualSense 컨트롤러를 위한 Windows 프로그램입니다. �
   </tr>
   <tr>
     <td valign="top"><b><a href="https://youtu.be/buaXRxuwuzE">Hapticlink가 하는 일</a></b> (1:35)<br>블루투스만 연결했을 때와 Hapticlink를 켰을 때의 패드 소리를 들려 드리고, 속도와 안정성, 패드 점검을 보여 드립니다.</td>
-    <td valign="top"><b><a href="https://youtu.be/ffSqCBLcKko">설치 방법</a></b> (1:29)<br>내려받기부터 첫 연결까지, Windows 경고 창을 넘기는 방법도 함께 담았습니다.</td>
+    <td valign="top"><b><a href="https://youtu.be/ffSqCBLcKko">설치 방법</a></b> (1:29)<br>다운로드부터 첫 연결까지, Windows 경고 창을 넘기는 방법도 함께 담았습니다.</td>
   </tr>
 </table>
 
@@ -191,7 +200,7 @@ PS5도, 지원 게임도 필요하지 않습니다.
 | 조명 · 진동 | 라이트바 색, 플레이어 LED, 마이크 LED, 좌우 모터 |
 | 모션 | 패드의 기울기를 그대로 따라가는 3D 모델 |
 
-배터리 잔량과 충전 상태는 항상 화면 위쪽에 표시됩니다. 화면 언어는 한국어와 영어 중에서 고를 수 있습니다.
+배터리 잔량과 충전 상태는 항상 화면 위쪽에 표시됩니다. 화면 언어는 일곱 가지입니다: 한국어, 영어, 일본어, 중국어 간체, 스페인어, 브라질 포르투갈어, 러시아어. 화면 위쪽의 선택 상자에서 고릅니다.
 
 ## 새 버전 알림과 가벼운 업데이트
 
@@ -212,9 +221,9 @@ PS5도, 지원 게임도 필요하지 않습니다.
 
 맨 위 버튼이나 [Releases](https://github.com/Johyeonwoooooooo/Hapticlink/releases)에서 설치 파일을 받아 실행해 주세요.
 
-- Hapticlink와 함께, 게임 연결에 필요한 드라이버 두 개가 설치됩니다: [usbip-win2](https://github.com/vadimgrn/usbip-win2) 0.9.8.1, [HidHide](https://github.com/nefarius/HidHide) 1.5.230. 각 제작자가 서명한 설치 파일을 그대로 사용하며, 설치 중에 따로 내려받는 것은 없습니다.
+- Hapticlink와 함께, 게임 연결에 필요한 드라이버 두 개가 설치됩니다: [usbip-win2](https://github.com/vadimgrn/usbip-win2) 0.9.8.1, [HidHide](https://github.com/nefarius/HidHide) 1.5.230. 각 제작자가 서명한 설치 파일을 그대로 사용하며, 설치 중에 따로 다운로드하는 것은 없습니다.
 - Windows를 다시 시작해야 할 수 있습니다.
-- 처음 실행하면 사용할 언어와 Windows를 시작할 때 함께 켤지를 묻습니다. 둘 다 나중에 바꿀 수 있습니다.
+- 처음 실행하면 일곱 언어 중 사용할 언어와 Windows를 시작할 때 함께 켤지를 묻습니다. 둘 다 나중에 바꿀 수 있습니다.
 - 아직 코드 서명이 되어 있지 않습니다. "Windows의 PC 보호" 창이 뜨면 *추가 정보* → *실행*을 눌러 주세요.
 - 새 버전이 나오면 알려 드립니다. 창이 열려 있으면 창에서, 트레이에 있으면 Windows 알림으로 알립니다. 설치는 직접 누를 때만 하며, 알림은 정보 탭에서 끌 수 있습니다.
 - 새 버전은 정보 탭의 *업데이트*에서 받을 수 있습니다. 인터넷 연결이 필요하며, 설정은 그대로 남습니다. 더 낮은 버전으로 되돌릴 수도 있습니다.
