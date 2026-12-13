@@ -38,6 +38,8 @@ Hapticlink is a Windows program for the DualSense controller. It does two things
 
 **It lets a wireless controller work in games just like a wired one.** Pair your controller over Bluetooth, open Hapticlink, and start your game. Haptic feedback, adaptive triggers and the controller speaker all work, with no cable and no dongle.
 
+**New in 1.1: Xbox 360 mode.** The Xbox app asks for an Xbox controller before a cloud game will start. Switch to Xbox 360 mode and your PC sees the DualSense as one, still over Bluetooth.
+
 **It tells you whether a controller is healthy.** It is handy when you suspect stick drift, or after a repair. Simply follow what the screen asks, and it will tell you, part by part, whether each one is fine or faulty.
 
 Everything stays on your PC. Hapticlink sends nothing about you or your computer anywhere.
@@ -71,7 +73,7 @@ Everything stays on your PC. Hapticlink sends nothing about you or your computer
 
 The videos are in English, with Korean audio and subtitles in English and Korean.
 
-More: <a href="https://youtu.be/q0YBO-HR8os">a one-minute tour of the features</a>, and everything else on the <a href="https://www.youtube.com/@hapticlink-official">Hapticlink YouTube channel</a>. The same overview is on the website at <a href="https://iterion.app/hapticlink/">iterion.app/hapticlink</a>.
+More: <a href="https://youtu.be/q0YBO-HR8os">a one-minute tour of the features</a>, and everything else on the <a href="https://www.youtube.com/@hapticlink-official">Hapticlink YouTube channel</a>. The same overview is on the website at <a href="https://iterion.app/hapticlink/">iterion.app/hapticlink</a>. New in 1.1: <a href="https://youtu.be/8i_v4dayn-s">the Xbox mode trailer</a> (26 seconds).
 
 ## 2 ms ahead of the cable, on average
 
@@ -121,6 +123,22 @@ Hapticlink shows the game a wired DualSense and carries everything across to you
 - **Haptic strength**: you can adjust it from 0 to 300%, and it takes effect while you play.
 - **A cable only charges**: you can plug one in mid-game and nothing changes. If you would like the cable's own quality for a session, one button switches to it, and unplugging the cable brings you back to wireless.
 - **It stays out of your way**: it sits quietly in the tray, can start with Windows if you wish, and puts everything back the way it was when you quit.
+
+## Xbox cloud gaming, with the same controller
+
+![The card that offers Xbox 360 mode: Xbox app detected, Switch to Xbox 360 mode?](docs/en/offer.png)
+
+The Xbox app will not start a cloud game without an Xbox controller. In Xbox 360 mode, Hapticlink shows your PC an Xbox 360 controller in place of the DualSense, and the game starts. The controller stays on Bluetooth, and there is nothing new to install.
+
+![Switch controller mode on the Game bridge tab, with Xbox 360 selected](docs/en/xbox.png)
+
+- **It offers the switch itself**: when you open the Xbox app, a small card asks whether to switch. Nothing changes until you say yes, and the card leaves after 15 seconds.
+- **Three ways to switch**: the card, *Switch controller mode* on the Game bridge tab (or the tray menu), or holding the touchpad button and the mute button on the controller for one second.
+- **It goes back by itself**: when the cloud game ends, the controller is a DualSense again, and a Windows notification tells you so.
+- **You can tell from the controller**: in Xbox 360 mode the light bar shows the opposite of your colour.
+- **Rumble only**: games send an Xbox controller nothing but rumble, so haptic feedback, adaptive triggers and the controller speaker work in DualSense mode only. Rumble follows the haptic strength slider.
+
+Tested with Xbox Cloud Gaming in the Xbox app for Windows.
 
 ## The connection, shown over your game
 
@@ -221,6 +239,7 @@ This is how updates work from 1.0.4 on. Coming from 1.0.3 or earlier, the update
 
 Please download the installer from the button at the top, or from [Releases](https://github.com/Johyeonwoooooooo/Hapticlink/releases), and run it.
 
+- The installer asks where to install Hapticlink and whether to put a shortcut on the desktop.
 - Along with Hapticlink, it installs the two drivers the game bridge needs: [usbip-win2](https://github.com/vadimgrn/usbip-win2) 0.9.8.1 and [HidHide](https://github.com/nefarius/HidHide) 1.5.230. Each comes with its maker's own signed installer, and nothing is downloaded during installation.
 - Windows may ask you to restart.
 - The first time it runs, Hapticlink asks which of the seven languages to use and whether it should start with Windows. You can change both later.
@@ -235,6 +254,9 @@ Please download the installer from the button at the top, or from [Releases](htt
 **Which games work?**
 Games that support the DualSense's haptics and adaptive triggers on PC over a cable should work. If your game uses Steam Input for the controller, please try it both on and off, as different games prefer different settings.
 
+**Haptics and adaptive triggers do not work in Xbox 360 mode.**
+That is expected: games send an Xbox controller only rumble. For haptics and adaptive triggers, switch back to DualSense mode and play a game that supports the DualSense.
+
 **Is wireless as strong as a cable?**
 Not quite. Bluetooth carries a little less detail than a cable, so the same effect feels slightly softer. The strength slider makes up for most of the difference.
 
@@ -248,7 +270,7 @@ This can happen after using the cable directly. Just press the PS button and the
 No, they do not. They apply only while that tab is open, and a running game's own settings take priority.
 
 **Does it send anything to a server?**
-No, it does not. There are no accounts and no telemetry. It connects to GitHub in two cases: when it starts or its window opens, to ask whether a new version is out (once a day at most; this can be switched off on the About tab), and when you press Update, to get the list of versions and the installer. The part that draws the screen is built so that it cannot even look up a host name.
+No, it does not. There are no accounts and no telemetry. It connects to GitHub in two cases: when it starts or its window opens, to ask whether a new version is out (once a day at most; this can be switched off on the About tab), and when you press Update, to get the list of versions and the installer. The part that draws the screen is built so that it cannot even look up a host name. Every release is checked before it goes out: a script starts the program and fails if anything it requests, or any socket it holds, points outside your PC (the check runs without the look for a new version and without the game bridge). 1.1.0 passed, both from source and as built. For Xbox 360 mode, Hapticlink looks only at whether the Xbox app's window is in front and whether that app has network sockets open; it reads nothing they carry and sends nothing.
 
 ## Contact
 

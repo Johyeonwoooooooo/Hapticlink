@@ -38,6 +38,8 @@ O Hapticlink é um programa para Windows feito para o controle DualSense. Ele fa
 
 **Faz o controle sem fio funcionar nos jogos igual a um com fio.** Pareie o controle por Bluetooth, abra o Hapticlink e inicie o jogo. Resposta tátil, gatilhos adaptáveis e o alto-falante do controle funcionam, sem cabo e sem dongle.
 
+**Novidade da 1.1: modo Xbox 360.** O app Xbox pede um controle Xbox antes de iniciar um jogo na nuvem. Mude para o modo Xbox 360 e o PC passa a ver o DualSense como um, ainda por Bluetooth.
+
 **Mostra se o controle está em bom estado.** É útil quando você desconfia de drift no analógico ou depois de um conserto. Basta seguir o que a tela pede, e ele diz, componente por componente, se está normal ou com defeito.
 
 Tudo fica no seu PC. O Hapticlink não envia nada sobre você nem sobre o seu computador para lugar nenhum.
@@ -71,7 +73,7 @@ Tudo fica no seu PC. O Hapticlink não envia nada sobre você nem sobre o seu co
 
 Os vídeos são em inglês, com áudio em coreano e legendas em inglês e coreano. Não há áudio nem legendas em português.
 
-Tem mais: <a href="https://youtu.be/q0YBO-HR8os">um tour de um minuto pelas funções</a>, e todo o resto no <a href="https://www.youtube.com/@hapticlink-official">canal do Hapticlink no YouTube</a>. A mesma apresentação está no site, em <a href="https://iterion.app/hapticlink/">iterion.app/hapticlink</a>.
+Tem mais: <a href="https://youtu.be/q0YBO-HR8os">um tour de um minuto pelas funções</a>, e todo o resto no <a href="https://www.youtube.com/@hapticlink-official">canal do Hapticlink no YouTube</a>. A mesma apresentação está no site, em <a href="https://iterion.app/hapticlink/">iterion.app/hapticlink</a>. Novidade da 1.1: <a href="https://youtu.be/8i_v4dayn-s">o trailer do modo Xbox</a> (26 segundos).
 
 ## 2 ms à frente do cabo, em média
 
@@ -121,6 +123,22 @@ O Hapticlink mostra ao jogo um DualSense com fio e leva tudo até o seu controle
 - **Intensidade tátil**: dá para ajustar de 0 a 300%, e a mudança vale na hora, com o jogo rodando.
 - **O cabo só carrega**: você pode conectá-lo no meio do jogo e nada muda. Se quiser a qualidade do cabo em uma sessão, um botão faz a troca, e ao desconectar o cabo você volta ao modo sem fio.
 - **Não atrapalha**: fica quietinho na bandeja do sistema, pode iniciar com o Windows se você quiser e, ao sair, deixa tudo como estava.
+
+## Jogos na nuvem do Xbox, com o mesmo controle
+
+![O cartão que oferece o modo Xbox 360: app Xbox detectado, mudar para o modo Xbox 360?](docs/pt/offer.png)
+
+O app Xbox não inicia um jogo na nuvem sem um controle Xbox. No modo Xbox 360, o Hapticlink mostra ao PC um controle Xbox 360 no lugar do DualSense, e o jogo inicia. O controle continua no Bluetooth e não há nada novo para instalar.
+
+![Alterar modo do controle na aba Conexão com jogos, com Xbox 360 selecionado](docs/pt/xbox.png)
+
+- **Ele mesmo oferece a troca**: ao abrir o app Xbox, um pequeno cartão pergunta se você quer mudar. Nada muda até você aceitar, e o cartão some depois de 15 segundos.
+- **Três jeitos de trocar**: o cartão, *Alterar modo do controle* na aba Conexão com jogos (ou o menu da bandeja), ou segurar o botão do touch pad e o botão de mudo do controle por um segundo.
+- **Volta sozinho**: quando o jogo na nuvem termina, o controle volta a ser um DualSense, e uma notificação do Windows avisa.
+- **Dá para ver no controle**: no modo Xbox 360, a barra de luz mostra a cor oposta à sua.
+- **Só vibração**: os jogos enviam apenas vibração a um controle Xbox, então a resposta tátil, os gatilhos adaptáveis e o alto-falante do controle funcionam somente no modo DualSense. A vibração segue o controle deslizante de intensidade tátil.
+
+Testado com o Xbox Cloud Gaming no app Xbox para Windows.
 
 ## A conexão, mostrada sobre o jogo
 
@@ -221,6 +239,7 @@ O Hapticlink avisa quando sai uma versão nova. Com a janela aberta, ele mostra 
 
 Baixe o instalador pelo botão no topo ou em [Releases](https://github.com/Johyeonwoooooooo/Hapticlink/releases) e execute-o.
 
+- O instalador pergunta onde instalar o Hapticlink e se você quer um atalho na área de trabalho.
 - Junto com o Hapticlink, ele instala os dois drivers de que a conexão com jogos precisa: [usbip-win2](https://github.com/vadimgrn/usbip-win2) 0.9.8.1 e [HidHide](https://github.com/nefarius/HidHide) 1.5.230. Cada um vem com o instalador assinado pelo próprio desenvolvedor, e nada é baixado durante a instalação.
 - O Windows pode pedir para reiniciar.
 - Na primeira execução, o Hapticlink pergunta qual dos sete idiomas usar e se deve iniciar junto com o Windows. Dá para mudar os dois depois.
@@ -235,6 +254,9 @@ Baixe o instalador pelo botão no topo ou em [Releases](https://github.com/Johye
 **Quais jogos funcionam?**
 Jogos que oferecem a resposta tátil e os gatilhos adaptáveis do DualSense no PC por cabo devem funcionar. Se o seu jogo usa o Steam Input para o controle, teste com ele ligado e desligado, pois cada jogo prefere uma configuração.
 
+**A resposta tátil e os gatilhos adaptáveis não funcionam no modo Xbox 360.**
+É o esperado: os jogos enviam apenas vibração a um controle Xbox. Para resposta tátil e gatilhos adaptáveis, volte ao modo DualSense e jogue um jogo compatível com o DualSense.
+
 **O sem fio é tão forte quanto o cabo?**
 Não exatamente. O Bluetooth carrega um pouco menos de detalhe do que o cabo, então o mesmo efeito fica um pouco mais suave. O controle deslizante de intensidade compensa a maior parte da diferença.
 
@@ -248,7 +270,7 @@ Isso pode acontecer depois de usar a conexão direta por cabo. É só pressionar
 Não. Eles valem só com aquela aba aberta, e as configurações de um jogo em execução têm prioridade.
 
 **Ele envia alguma coisa para um servidor?**
-Não. Não há contas nem telemetria. Ele se conecta ao GitHub em dois casos: ao iniciar ou ao abrir a janela, para verificar se há versão nova (no máximo uma vez por dia; dá para desativar na aba Sobre), e quando você clica em Atualizar, para buscar a lista de versões e o instalador. A parte que desenha a tela é feita de um jeito que não consegue nem consultar um nome de host.
+Não. Não há contas nem telemetria. Ele se conecta ao GitHub em dois casos: ao iniciar ou ao abrir a janela, para verificar se há versão nova (no máximo uma vez por dia; dá para desativar na aba Sobre), e quando você clica em Atualizar, para buscar a lista de versões e o instalador. A parte que desenha a tela é feita de um jeito que não consegue nem consultar um nome de host. Cada versão é verificada antes de ser publicada: um script inicia o programa e falha se algo que ele solicita, ou algum socket que ele mantém aberto, apontar para fora do seu PC (a verificação roda sem a consulta de nova versão e sem a conexão com jogos). A 1.1.0 passou, tanto a partir do código-fonte quanto já compilada. Para o modo Xbox 360, o Hapticlink olha apenas se a janela do app Xbox está em primeiro plano e se esse app tem sockets de rede abertos; não lê nada do que trafega por eles e não envia nada.
 
 ## Contato
 
