@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.1.0/Hapticlink-Setup-1.1.0.exe"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20Windows%20%E7%89%88%20%C2%B7%201.1.0-2f7bff?style=for-the-badge" alt="下载 Windows 版 · 1.1.0" height="44"></a>
+  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.1.1/Hapticlink-Setup-1.1.1.exe"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20Windows%20%E7%89%88%20%C2%B7%201.1.1-2f7bff?style=for-the-badge" alt="下载 Windows 版 · 1.1.1" height="44"></a>
 </p>
 
 <p align="center">
@@ -270,7 +270,7 @@ Hapticlink 让游戏看到一个有线连接的 DualSense，再把游戏发来�
 不会。这些设置只在对应选项卡打开期间生效，游戏运行时以游戏自己的设置为准。
 
 **它会向服务器发送数据吗？**
-不会。没有账号，也没有遥测。只有两种情况会连接 GitHub：启动应用或打开窗口时检查是否有新版本（每天最多一次，可在“关于”选项卡中关闭），以及你点击“更新”后获取版本列表和安装程序。负责绘制界面的部分在设计上连主机名都无法查询。 每个版本在发布前都会经过检查：脚本启动程序，只要程序请求的地址或持有的套接字中有任何一个指向你的电脑之外，检查就会失败（检查时关闭了新版本检查和游戏桥接）。1.1.0 的源代码和构建版本均已通过。为了 Xbox 360 模式，Hapticlink 只查看 Xbox 应用的窗口是否在最前面，以及该应用是否打开了网络套接字；不读取其中传输的任何内容，也不发送任何东西。
+不会。没有账号，也没有遥测。只有两种情况会连接 GitHub：启动应用或打开窗口时检查是否有新版本（每天最多一次，可在“关于”选项卡中关闭），以及你点击“更新”后获取版本列表和安装程序。负责绘制界面的部分在设计上连主机名都无法查询。 每个版本在发布前都会经过检查：脚本启动程序，只要程序请求的地址或持有的套接字中有任何一个指向你的电脑之外，检查就会失败（检查时关闭了新版本检查和游戏桥接）。1.1.1 的源代码和构建版本均已通过。为了 Xbox 360 模式，Hapticlink 只查看 Xbox 应用的窗口是否在最前面，以及该应用是否打开了网络套接字；不读取其中传输的任何内容，也不发送任何东西。
 
 ## 联系我们
 

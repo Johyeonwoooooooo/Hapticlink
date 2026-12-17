@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.1.0/Hapticlink-Setup-1.1.0.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows%20%C2%B7%201.1.0-2f7bff?style=for-the-badge" alt="Download for Windows · 1.1.0" height="44"></a>
+  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.1.1/Hapticlink-Setup-1.1.1.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows%20%C2%B7%201.1.1-2f7bff?style=for-the-badge" alt="Download for Windows · 1.1.1" height="44"></a>
 </p>
 
 <p align="center">
@@ -270,7 +270,7 @@ This can happen after using the cable directly. Just press the PS button and the
 No, they do not. They apply only while that tab is open, and a running game's own settings take priority.
 
 **Does it send anything to a server?**
-No, it does not. There are no accounts and no telemetry. It connects to GitHub in two cases: when it starts or its window opens, to ask whether a new version is out (once a day at most; this can be switched off on the About tab), and when you press Update, to get the list of versions and the installer. The part that draws the screen is built so that it cannot even look up a host name. Every release is checked before it goes out: a script starts the program and fails if anything it requests, or any socket it holds, points outside your PC (the check runs without the look for a new version and without the game bridge). 1.1.0 passed, both from source and as built. For Xbox 360 mode, Hapticlink looks only at whether the Xbox app's window is in front and whether that app has network sockets open; it reads nothing they carry and sends nothing.
+No, it does not. There are no accounts and no telemetry. It connects to GitHub in two cases: when it starts or its window opens, to ask whether a new version is out (once a day at most; this can be switched off on the About tab), and when you press Update, to get the list of versions and the installer. The part that draws the screen is built so that it cannot even look up a host name. Every release is checked before it goes out: a script starts the program and fails if anything it requests, or any socket it holds, points outside your PC (the check runs without the look for a new version and without the game bridge). 1.1.1 passed, both from source and as built. For Xbox 360 mode, Hapticlink looks only at whether the Xbox app's window is in front and whether that app has network sockets open; it reads nothing they carry and sends nothing.
 
 ## Contact
 

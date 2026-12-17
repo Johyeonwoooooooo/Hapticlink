@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.1.0/Hapticlink-Setup-1.1.0.exe"><img src="https://img.shields.io/badge/Baixar%20para%20Windows%20%C2%B7%201.1.0-2f7bff?style=for-the-badge" alt="Baixar para Windows · 1.1.0" height="44"></a>
+  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.1.1/Hapticlink-Setup-1.1.1.exe"><img src="https://img.shields.io/badge/Baixar%20para%20Windows%20%C2%B7%201.1.1-2f7bff?style=for-the-badge" alt="Baixar para Windows · 1.1.1" height="44"></a>
 </p>
 
 <p align="center">
@@ -270,7 +270,7 @@ Isso pode acontecer depois de usar a conexão direta por cabo. É só pressionar
 Não. Eles valem só com aquela aba aberta, e as configurações de um jogo em execução têm prioridade.
 
 **Ele envia alguma coisa para um servidor?**
-Não. Não há contas nem telemetria. Ele se conecta ao GitHub em dois casos: ao iniciar ou ao abrir a janela, para verificar se há versão nova (no máximo uma vez por dia; dá para desativar na aba Sobre), e quando você clica em Atualizar, para buscar a lista de versões e o instalador. A parte que desenha a tela é feita de um jeito que não consegue nem consultar um nome de host. Cada versão é verificada antes de ser publicada: um script inicia o programa e falha se algo que ele solicita, ou algum socket que ele mantém aberto, apontar para fora do seu PC (a verificação roda sem a consulta de nova versão e sem a conexão com jogos). A 1.1.0 passou, tanto a partir do código-fonte quanto já compilada. Para o modo Xbox 360, o Hapticlink olha apenas se a janela do app Xbox está em primeiro plano e se esse app tem sockets de rede abertos; não lê nada do que trafega por eles e não envia nada.
+Não. Não há contas nem telemetria. Ele se conecta ao GitHub em dois casos: ao iniciar ou ao abrir a janela, para verificar se há versão nova (no máximo uma vez por dia; dá para desativar na aba Sobre), e quando você clica em Atualizar, para buscar a lista de versões e o instalador. A parte que desenha a tela é feita de um jeito que não consegue nem consultar um nome de host. Cada versão é verificada antes de ser publicada: um script inicia o programa e falha se algo que ele solicita, ou algum socket que ele mantém aberto, apontar para fora do seu PC (a verificação roda sem a consulta de nova versão e sem a conexão com jogos). A 1.1.1 passou, tanto a partir do código-fonte quanto já compilada. Para o modo Xbox 360, o Hapticlink olha apenas se a janela do app Xbox está em primeiro plano e se esse app tem sockets de rede abertos; não lê nada do que trafega por eles e não envia nada.
 
 ## Contato
 
