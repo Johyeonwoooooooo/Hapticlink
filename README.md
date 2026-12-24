@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.1.1/Hapticlink-Setup-1.1.1.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows%20%C2%B7%201.1.1-2f7bff?style=for-the-badge" alt="Download for Windows · 1.1.1" height="44"></a>
+  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.2.0/Hapticlink-Setup-1.2.0.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows%20%C2%B7%201.2.0-2f7bff?style=for-the-badge" alt="Download for Windows · 1.2.0" height="44"></a>
 </p>
 
 <p align="center">
@@ -34,11 +34,13 @@
 
 ---
 
-Hapticlink is a Windows program for the DualSense controller. It does two things for you.
+Hapticlink is a Windows app for playing wirelessly with a DualSense controller and checking that everything works.
 
 **It lets a wireless controller work in games just like a wired one.** Pair your controller over Bluetooth, open Hapticlink, and start your game. Haptic feedback, adaptive triggers and the controller speaker all work, with no cable and no dongle.
 
-**New in 1.1: Xbox 360 mode.** The Xbox app asks for an Xbox controller before a cloud game will start. Switch to Xbox 360 mode and your PC sees the DualSense as one, still over Bluetooth.
+**New in 1.2.0** — Save a profile for each game and map touchpad gestures to button combinations, toggles or turbo.
+
+**Xbox 360 mode** lets you use the same wireless DualSense for Xbox Cloud Gaming. Windows sees it as an Xbox 360 controller.
 
 **It tells you whether a controller is healthy.** It is handy when you suspect stick drift, or after a repair. Simply follow what the screen asks, and it will tell you, part by part, whether each one is fine or faulty.
 
@@ -73,7 +75,7 @@ Everything stays on your PC. Hapticlink sends nothing about you or your computer
 
 The videos are in English, with Korean audio and subtitles in English and Korean.
 
-More: <a href="https://youtu.be/q0YBO-HR8os">a one-minute tour of the features</a>, and everything else on the <a href="https://www.youtube.com/@hapticlink-official">Hapticlink YouTube channel</a>. The same overview is on the website at <a href="https://iterion.app/hapticlink/">iterion.app/hapticlink</a>. New in 1.1: <a href="https://youtu.be/8i_v4dayn-s">the Xbox mode trailer</a> (26 seconds).
+Watch the <a href="https://youtu.be/q0YBO-HR8os">one-minute feature tour</a> or the <a href="https://youtu.be/8i_v4dayn-s">26-second Xbox mode trailer</a>. Find more videos on the <a href="https://www.youtube.com/@hapticlink-official">Hapticlink YouTube channel</a> and a full overview on the <a href="https://iterion.app/hapticlink/">website</a>.
 
 ## 2 ms ahead of the cable, on average
 
@@ -124,16 +126,32 @@ Hapticlink shows the game a wired DualSense and carries everything across to you
 - **A cable only charges**: you can plug one in mid-game and nothing changes. If you would like the cable's own quality for a session, one button switches to it, and unplugging the cable brings you back to wireless.
 - **It stays out of your way**: it sits quietly in the tray, can start with Windows if you wish, and puts everything back the way it was when you quit.
 
+## Touchpad mapping and game profiles
+
+The **Game profiles** list starts empty. Hapticlink adds Steam and Epic Games titles when it detects them running. If a game is missing, choose **New profile** and select its executable.
+
+Select a game, change just the settings you want and save. For example, set haptic strength to 120% for one game and Hapticlink will apply that strength when you launch it. Everything else follows your **Default settings**, even when you change them later.
+
+Under **Touchpad mapping**, you can assign clicks and swipes separately on each half of the touchpad.
+
+- **Button combinations** — Map a gesture to one button or up to three at once. For example, swipe right to press ○ and △ together.
+- **Toggle** — Assign L3 to a right-side click and choose **Toggle**. Click once to hold L3 and again to release it.
+- **Turbo** — Assign **Toggle turbo** to a gesture and choose a rate for each button (2–20 Hz). With turbo on, hold a button to repeat it and release to stop.
+
+The top-right overlay shows active toggles and turbo rates. Switching to another app turns turbo off and releases any buttons held by a toggle.
+
+To use mappings in a game, connect over Bluetooth and turn on **Game bridge**. Both DualSense and Xbox 360 modes are supported. A direct USB connection supports the preview only.
+
 ## Xbox cloud gaming, with the same controller
 
 ![The card that offers Xbox 360 mode: Xbox app detected, Switch to Xbox 360 mode?](docs/en/offer.png)
 
 The Xbox app will not start a cloud game without an Xbox controller. In Xbox 360 mode, Hapticlink shows your PC an Xbox 360 controller in place of the DualSense, and the game starts. The controller stays on Bluetooth, and there is nothing new to install.
 
-![Switch controller mode on the Game bridge tab, with Xbox 360 selected](docs/en/xbox.png)
+![Controller mode on the Game bridge tab, with Xbox 360 selected](docs/en/xbox.png)
 
 - **It offers the switch itself**: when you open the Xbox app, a small card asks whether to switch. Nothing changes until you say yes, and the card leaves after 15 seconds.
-- **Three ways to switch**: the card, *Switch controller mode* on the Game bridge tab (or the tray menu), or holding the touchpad button and the mute button on the controller for one second.
+- **Three ways to switch**: the card, *Controller mode* on the Game bridge tab (or the tray menu), or holding the touchpad button and the mute button on the controller for one second.
 - **It goes back by itself**: when the cloud game ends, the controller is a DualSense again, and a Windows notification tells you so.
 - **You can tell from the controller**: in Xbox 360 mode the light bar shows the opposite of your colour.
 - **Rumble only**: games send an Xbox controller nothing but rumble, so haptic feedback, adaptive triggers and the controller speaker work in DualSense mode only. Rumble follows the haptic strength slider.
@@ -142,31 +160,31 @@ Tested with Xbox Cloud Gaming in the Xbox app for Windows.
 
 ## The connection, shown over your game
 
-![The overlay in four situations: most of the time (green, good), when the connection stumbles (amber, fair, and why), with the battery at 20% or less (a red battery), and when you want the detail (inputs per second and the max input interval)](docs/en/overlay.png)
+![The overlay in four situations: most of the time (green, good), when the connection stumbles (amber, fair, and why), with the battery at 20% or less (a red battery), and when you want the detail (input rate and maximum input interval)](docs/en/overlay.png)
 
 Wireless stumbles now and then. The overlay shows, small and over your game, how the controller's Bluetooth connection is doing right now. When input feels off, you can tell at once whether it is the controller.
 
 - **A colour to read at a glance**: green is good, amber is fair, red is poor. When it is fair or poor, the reason is shown beside it.
 - **Battery**: it shows the charge, and turns red at 20% or less.
-- **Only when needed**: set it to "Only when something is wrong" and it stays out of sight, appearing only when the connection stumbles or the battery runs low. If you already use another overlay, your screen does not get crowded.
+- **Only when needed**: set it to "Only on alerts" and it stays out of sight, appearing only when the connection stumbles or the battery runs low. If you already use another overlay, your screen does not get crowded.
 - **Toggle it from anywhere**: a keyboard shortcut (Ctrl+Alt+H by default) or controller buttons (L1 + R1 + L2 + R2 + the touchpad button by default) switch it on and off in the middle of a game. Both can be changed.
 - **Put it where you like**: drag the grip at its right end to move it, and it snaps to the edges of the screen.
 
-![The overlay settings on the About tab: preview, content, when to show, size, position, keyboard shortcut and controller buttons](docs/en/overlay-settings.png)
+![The overlay settings on the About tab: Preview, Content, Show overlay, Size, Position, Keyboard shortcut and Controller buttons](docs/en/overlay-settings.png)
 
-Choose how much it shows, Minimal, Normal or Diagnostic, or pick Custom. With Custom, drag the pieces up into the preview, drag them into another order, and drag one out to remove it. What you see there is the overlay.
+Choose how much it shows, Minimal, Normal or Diagnostics, or pick Custom. With Custom, drag the pieces up into the preview, drag them into another order, and drag one out to remove it. What you see there is the overlay.
 
 The overlay starts switched off, and is switched on from the About tab. It may not show over a game in exclusive full screen. If so, try the game in borderless window mode.
 
 ## Disconnect the controller, power it off, pick which one
 
-![The About tab: selecting a controller, powering off the connected controller, the overlay, updating, update notifications](docs/en/about.png)
+![The About tab: Select controller, Power off the connected controller, Overlay, Update and Update notifications](docs/en/about.png)
 
 - **Disconnect**: *Disconnect*, at the top of the window, makes Hapticlink let go of the controller. It stays on, as an ordinary Bluetooth controller. *Connect controller* takes it up again.
 - **Power off**: the About tab switches the connected controller off at once. No need to hold the PS button down after a game. Press the PS button to switch it back on.
-- **Select a controller**: with several controllers connected over Bluetooth, you can say which one Hapticlink uses. If the one you picked is off, it waits for it rather than taking another.
+- **Select controller**: with several controllers connected over Bluetooth, you can say which one Hapticlink uses. If the one you picked is off, it waits for it rather than taking another.
 
-## A one-minute diagnosis
+## Diagnostics in one minute
 
 ![Touchpad stage: the cells you rub fill in with rainbow colours](docs/en/touchpad.png)
 
@@ -188,13 +206,13 @@ The sticks draw their own range as you move them. Wherever the shape is dented, 
 
 ## Results, part by part
 
-![Result sheet: OK or faulty for each part, with the numbers](docs/en/result.png)
+![Result sheet: OK or Failed for each part, with the numbers](docs/en/result.png)
 
 At the end you are left with five cards. A healthy part shows its numbers, and a faulty one tells you what failed, for example "No input: L3" or "R stick does not reach ↗". You are welcome to paste it straight into a listing or a repair request.
 
 ## See your triggers and rumble
 
-![Experience tab: trigger resistance curve and motor waveform](docs/en/play.png)
+![Effects tab: trigger resistance curve and motor waveform](docs/en/play.png)
 
 Adaptive triggers are hard to put into words, so Hapticlink draws them for you.
 
@@ -214,9 +232,11 @@ Buttons light up, sticks tilt and triggers pull. Stand the controller up and the
 
 | Tab | What it does |
 | --- | --- |
-| Adaptive triggers | Choose off, resistance, trigger pull or vibration for L2 and R2 separately. Sliders apply as you move them |
-| Lighting · Rumble | Light bar colour, player LEDs, microphone LED, both motors |
+| Adaptive triggers | Choose Off, Resistance, Trigger break or Vibration for L2 and R2 separately. Sliders apply as you move them |
+| Game profiles → Default settings (desktop app) | Set the light bar colour, player LEDs and microphone LED, and test both rumble motors. In a browser, use the Lighting · Rumble tab. |
 | Motion | A 3D model that follows the controller's tilt |
+
+In DualSense mode, the desktop app keeps your chosen light bar colour while you play. To use the colour from **Default settings** for a game, turn off **Light bar** in its profile and save.
 
 Battery level and charging state are always shown at the top. The interface comes in seven languages: Korean, English, Japanese, Simplified Chinese, Spanish, Brazilian Portuguese and Russian. Pick one from the box at the top.
 
@@ -237,7 +257,9 @@ This is how updates work from 1.0.4 on. Coming from 1.0.3 or earlier, the update
 
 ## Install
 
-Please download the installer from the button at the top, or from [Releases](https://github.com/Johyeonwoooooooo/Hapticlink/releases), and run it.
+**Already using Hapticlink?** Close your game and go to **About → Update** to install 1.2.0 and keep your settings. Running the installer directly resets them.
+
+**Installing for the first time?** Download the installer using the button at the top or from [Releases](https://github.com/Johyeonwoooooooo/Hapticlink/releases), then run it.
 
 - The installer asks where to install Hapticlink and whether to put a shortcut on the desktop.
 - Along with Hapticlink, it installs the two drivers the game bridge needs: [usbip-win2](https://github.com/vadimgrn/usbip-win2) 0.9.8.1 and [HidHide](https://github.com/nefarius/HidHide) 1.5.230. Each comes with its maker's own signed installer, and nothing is downloaded during installation.
@@ -261,7 +283,7 @@ That is expected: games send an Xbox controller only rumble. For haptics and ada
 Not quite. Bluetooth carries a little less detail than a cable, so the same effect feels slightly softer. The strength slider makes up for most of the difference.
 
 **I plugged the cable in and nothing changed.**
-That is how it is meant to work: the cable only charges, and play carries on wirelessly. If you would like to use the cable itself, please press "Use the cable directly, this once" in the Game bridge tab and restart your game.
+That is how it is meant to work: the cable only charges, and play carries on wirelessly. To play over USB, select "Use USB this session" on the Game bridge tab and restart your game.
 
 **The controller switched off when I pulled the cable out.**
 This can happen after using the cable directly. Just press the PS button and the controller will reconnect wirelessly.
@@ -270,7 +292,7 @@ This can happen after using the cable directly. Just press the PS button and the
 No, they do not. They apply only while that tab is open, and a running game's own settings take priority.
 
 **Does it send anything to a server?**
-No, it does not. There are no accounts and no telemetry. It connects to GitHub in two cases: when it starts or its window opens, to ask whether a new version is out (once a day at most; this can be switched off on the About tab), and when you press Update, to get the list of versions and the installer. The part that draws the screen is built so that it cannot even look up a host name. Every release is checked before it goes out: a script starts the program and fails if anything it requests, or any socket it holds, points outside your PC (the check runs without the look for a new version and without the game bridge). 1.1.1 passed, both from source and as built. For Xbox 360 mode, Hapticlink looks only at whether the Xbox app's window is in front and whether that app has network sockets open; it reads nothing they carry and sends nothing.
+No, it does not. There are no accounts and no telemetry. It connects to GitHub in two cases: when it starts or its window opens, to ask whether a new version is out (once a day at most; this can be switched off on the About tab), and when you press Update, to get the list of versions and the installer. The part that draws the screen is built so that it cannot even look up a host name. Every release is checked before it goes out: a script starts the program and fails if anything it requests, or any socket it holds, points outside your PC (the check runs without the look for a new version and without the game bridge). Both the 1.2.0 build and its source passed this check. For Xbox 360 mode, Hapticlink looks only at whether the Xbox app's window is in front and whether that app has network sockets open; it reads nothing they carry and sends nothing.
 
 ## Contact
 

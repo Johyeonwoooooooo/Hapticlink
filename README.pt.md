@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.1.1/Hapticlink-Setup-1.1.1.exe"><img src="https://img.shields.io/badge/Baixar%20para%20Windows%20%C2%B7%201.1.1-2f7bff?style=for-the-badge" alt="Baixar para Windows · 1.1.1" height="44"></a>
+  <a href="https://github.com/Johyeonwoooooooo/Hapticlink/releases/download/v1.2.0/Hapticlink-Setup-1.2.0.exe"><img src="https://img.shields.io/badge/Baixar%20para%20Windows%20%C2%B7%201.2.0-2f7bff?style=for-the-badge" alt="Baixar para Windows · 1.2.0" height="44"></a>
 </p>
 
 <p align="center">
@@ -34,11 +34,11 @@
 
 ---
 
-O Hapticlink é um programa para Windows feito para o controle DualSense. Ele faz duas coisas por você.
+O Hapticlink é um aplicativo para usar o DualSense no Windows. **Na versão 1.2.0**, você pode mapear os gestos do touch pad e salvar um perfil para cada jogo.
 
 **Faz o controle sem fio funcionar nos jogos igual a um com fio.** Pareie o controle por Bluetooth, abra o Hapticlink e inicie o jogo. Resposta tátil, gatilhos adaptáveis e o alto-falante do controle funcionam, sem cabo e sem dongle.
 
-**Novidade da 1.1: modo Xbox 360.** O app Xbox pede um controle Xbox antes de iniciar um jogo na nuvem. Mude para o modo Xbox 360 e o PC passa a ver o DualSense como um, ainda por Bluetooth.
+**Modo Xbox 360.** Se o app Xbox pedir um controle Xbox para jogar na nuvem, ative esse modo. O PC vai reconhecer o DualSense como um controle Xbox 360 via Bluetooth.
 
 **Mostra se o controle está em bom estado.** É útil quando você desconfia de drift no analógico ou depois de um conserto. Basta seguir o que a tela pede, e ele diz, componente por componente, se está normal ou com defeito.
 
@@ -73,7 +73,7 @@ Tudo fica no seu PC. O Hapticlink não envia nada sobre você nem sobre o seu co
 
 Os vídeos são em inglês, com áudio em coreano e legendas em inglês e coreano. Não há áudio nem legendas em português.
 
-Tem mais: <a href="https://youtu.be/q0YBO-HR8os">um tour de um minuto pelas funções</a>, e todo o resto no <a href="https://www.youtube.com/@hapticlink-official">canal do Hapticlink no YouTube</a>. A mesma apresentação está no site, em <a href="https://iterion.app/hapticlink/">iterion.app/hapticlink</a>. Novidade da 1.1: <a href="https://youtu.be/8i_v4dayn-s">o trailer do modo Xbox</a> (26 segundos).
+Veja também <a href="https://youtu.be/q0YBO-HR8os">um tour de um minuto pelos recursos</a> e <a href="https://youtu.be/8i_v4dayn-s">o trailer do modo Xbox</a> (26 segundos). Há mais vídeos no <a href="https://www.youtube.com/@hapticlink-official">canal do Hapticlink no YouTube</a> e um resumo em <a href="https://iterion.app/hapticlink/">iterion.app/hapticlink</a>.
 
 ## 2 ms à frente do cabo, em média
 
@@ -120,13 +120,25 @@ Por Bluetooth, os jogos de Windows enxergam o DualSense como um gamepad comum: s
 
 O Hapticlink mostra ao jogo um DualSense com fio e leva tudo até o seu controle de verdade por Bluetooth. Você não precisa configurar nada no jogo.
 
-- **Intensidade tátil**: dá para ajustar de 0 a 300%, e a mudança vale na hora, com o jogo rodando.
+- **Intensidade da resposta tátil**: dá para ajustar de 0 a 300%, e a mudança vale na hora, com o jogo rodando.
 - **O cabo só carrega**: você pode conectá-lo no meio do jogo e nada muda. Se quiser a qualidade do cabo em uma sessão, um botão faz a troca, e ao desconectar o cabo você volta ao modo sem fio.
 - **Não atrapalha**: fica quietinho na bandeja do sistema, pode iniciar com o Windows se você quiser e, ao sair, deixa tudo como estava.
 
+## Mapeamento do touch pad e perfis por jogo
+
+Quando o Hapticlink detecta que você abriu um jogo da Steam ou da Epic Games, o jogo aparece automaticamente em **Perfis de jogo**. Se o jogo não aparecer, use **Novo perfil** para adicioná-lo manualmente. Ao abrir o jogo, o perfil aplica apenas as alterações que você salvou. O restante segue os **Ajustes padrão**.
+
+- Em **Gestos do touch pad**, escolha um clique ou um deslize para acionar um botão ou até três ao mesmo tempo.
+- Experimente atribuir o L3 ao clique no lado direito do touch pad e selecionar **Alternar**. Um clique mantém o L3 pressionado e outro o solta.
+- Atribua **Alternar turbo** a um gesto e escolha a velocidade de cada botão, de 2 a 20 Hz. Com o turbo ligado, o comando se repete enquanto você segura o botão.
+
+No canto superior direito, você vê se o turbo está ligado ou se algum botão continua pressionado. Ao mudar para outro aplicativo, o turbo desliga e os botões são soltos.
+
+Para usar o mapeamento no jogo, conecte o controle por Bluetooth e ative **Conexão com jogos** no modo DualSense ou Xbox 360. Com o controle conectado diretamente por USB, o mapeamento só funciona na prévia.
+
 ## Jogos na nuvem do Xbox, com o mesmo controle
 
-![O cartão que oferece o modo Xbox 360: app Xbox detectado, mudar para o modo Xbox 360?](docs/pt/offer.png)
+![O cartão que oferece o modo Xbox 360: “App Xbox detectado”, “Alternar para o modo Xbox 360?”](docs/pt/offer.png)
 
 O app Xbox não inicia um jogo na nuvem sem um controle Xbox. No modo Xbox 360, o Hapticlink mostra ao PC um controle Xbox 360 no lugar do DualSense, e o jogo inicia. O controle continua no Bluetooth e não há nada novo para instalar.
 
@@ -142,7 +154,7 @@ Testado com o Xbox Cloud Gaming no app Xbox para Windows.
 
 ## A conexão, mostrada sobre o jogo
 
-![O overlay em quatro situações: na maior parte do tempo (verde, boa), quando a conexão oscila (laranja, regular, com o motivo), com a bateria em 20% ou menos (bateria vermelha) e quando você quer os detalhes (entradas por segundo e atraso máx.)](docs/pt/overlay.png)
+![O overlay em quatro situações: na maior parte do tempo (verde, boa), quando a conexão oscila (laranja, regular, com o motivo), com a bateria em 20% ou menos (bateria vermelha) e quando você quer os detalhes (entradas por segundo e intervalo máximo entre entradas)](docs/pt/overlay.png)
 
 Conexão sem fio oscila de vez em quando. O overlay mostra, pequeno e por cima do jogo, como está a conexão Bluetooth do controle naquele momento. Quando os comandos parecerem estranhos, você sabe na hora se o problema é o controle.
 
@@ -166,7 +178,7 @@ O overlay vem desativado e é ativado na aba Sobre. Ele pode não aparecer sobre
 - **Desligar**: a aba Sobre desliga o controle conectado na hora. Não precisa ficar segurando o botão PS depois de jogar. Para ligar de novo, pressione o botão PS.
 - **Selecionar controle**: com vários controles conectados por Bluetooth, você define qual o Hapticlink usa. Se o escolhido estiver desligado, o app espera por ele em vez de usar outro.
 
-## Um diagnóstico de um minuto
+## Diagnóstico em um minuto
 
 ![Etapa do touch pad: os quadrados por onde você passa o dedo se enchem com as cores do arco-íris](docs/pt/touchpad.png)
 
@@ -188,7 +200,7 @@ Os analógicos desenham o próprio alcance conforme você os move. Onde a forma 
 
 ## Resultados, componente por componente
 
-![Tabela de resultados: Normal ou Defeito para cada componente, com os números](docs/pt/result.png)
+![Tabela de resultados: Normal ou Falha para cada componente, com os números](docs/pt/result.png)
 
 No fim, sobram cinco cartões. Um componente normal mostra os números, e um com defeito diz o que falhou, por exemplo "Sem resposta: L3" ou "Analógico R não chega ao fim na direção ↗". Pode colar direto em um anúncio de venda ou em um pedido de assistência.
 
@@ -215,8 +227,10 @@ Os botões acendem, os analógicos inclinam e os gatilhos afundam. Coloque o con
 | Aba | O que faz |
 | --- | --- |
 | Gatilhos adaptáveis | Escolha Desligado, Resistência (Feedback), Arma (Weapon) ou Vibração (Vibration) para L2 e R2 separadamente. Os controles deslizantes valem na hora, conforme você os move |
-| Luzes · vibração | Cor da barra de luz, LEDs de jogador, LED do microfone, os dois motores |
+| Perfis de jogo → Ajustes padrão (app para PC) | Ajuste a cor da barra de luz, os LEDs de jogador e o LED do microfone e teste a vibração dos dois motores. No navegador, use a aba Luzes · vibração. |
 | Movimento | Um modelo 3D que acompanha a inclinação do controle |
+
+No modo DualSense, o app para PC mantém a cor escolhida para a barra de luz enquanto você joga. Para usar a cor dos **Ajustes padrão** em um jogo, desative **Barra de luz** no perfil desse jogo e salve as alterações.
 
 O nível da bateria e o estado de carga ficam sempre visíveis no topo. A interface está disponível em sete idiomas: coreano, inglês, japonês, chinês simplificado, espanhol, português do Brasil e russo. Escolha um na caixa de seleção no topo.
 
@@ -237,7 +251,9 @@ O Hapticlink avisa quando sai uma versão nova. Com a janela aberta, ele mostra 
 
 ## Instalação
 
-Baixe o instalador pelo botão no topo ou em [Releases](https://github.com/Johyeonwoooooooo/Hapticlink/releases) e execute-o.
+**Se você já usa o Hapticlink**, atualize em **Sobre → Atualizar** para manter suas configurações. Executar o instalador novamente restaura os ajustes padrão. A atualização requer internet e, nesse mesmo menu, você pode voltar a uma versão anterior.
+
+Para instalar o Hapticlink pela primeira vez, baixe o instalador pelo botão no topo ou em [Releases](https://github.com/Johyeonwoooooooo/Hapticlink/releases) e execute-o.
 
 - O instalador pergunta onde instalar o Hapticlink e se você quer um atalho na área de trabalho.
 - Junto com o Hapticlink, ele instala os dois drivers de que a conexão com jogos precisa: [usbip-win2](https://github.com/vadimgrn/usbip-win2) 0.9.8.1 e [HidHide](https://github.com/nefarius/HidHide) 1.5.230. Cada um vem com o instalador assinado pelo próprio desenvolvedor, e nada é baixado durante a instalação.
@@ -245,7 +261,6 @@ Baixe o instalador pelo botão no topo ou em [Releases](https://github.com/Johye
 - Na primeira execução, o Hapticlink pergunta qual dos sete idiomas usar e se deve iniciar junto com o Windows. Dá para mudar os dois depois.
 - O programa ainda não tem assinatura de código. Se aparecer a tela "O Windows protegeu o computador", escolha *Mais informações* e depois *Executar assim mesmo*.
 - Quando sai uma versão nova, o Hapticlink avisa: na própria janela, se ela estiver aberta, ou com uma notificação do Windows, se estiver na bandeja do sistema. Nada é instalado até você mandar, e o aviso pode ser desativado na aba Sobre.
-- As versões novas chegam por *Atualizar*, na aba Sobre. É preciso estar conectado à internet, e suas configurações são mantidas. Também dá para voltar a uma versão mais antiga por ali.
 - Uma atualização baixa e substitui só os arquivos que mudaram (cerca de 9 MB). Uma versão que só muda o que a janela mostra é aplicada sem interromper o jogo. O Windows pergunta uma vez se você permite a alteração.
 - Desinstalar também remove os drivers que este instalador colocou. Os drivers que já estavam no seu PC não são tocados.
 
@@ -261,7 +276,7 @@ Jogos que oferecem a resposta tátil e os gatilhos adaptáveis do DualSense no P
 Não exatamente. O Bluetooth carrega um pouco menos de detalhe do que o cabo, então o mesmo efeito fica um pouco mais suave. O controle deslizante de intensidade compensa a maior parte da diferença.
 
 **Conectei o cabo e nada mudou.**
-É assim mesmo que deve funcionar: o cabo só carrega, e o jogo continua sem fio. Se quiser usar o cabo de verdade, clique em "Conectar por cabo só desta vez" na aba Conexão com jogos e reinicie o jogo.
+É assim mesmo que deve funcionar: o cabo só carrega, e o jogo continua sem fio. Para jogar via USB, selecione "Usar USB desta vez" na aba Conexão com jogos e reinicie o jogo.
 
 **O controle desligou quando tirei o cabo.**
 Isso pode acontecer depois de usar a conexão direta por cabo. É só pressionar o botão PS e o controle se reconecta sem fio.
@@ -270,7 +285,7 @@ Isso pode acontecer depois de usar a conexão direta por cabo. É só pressionar
 Não. Eles valem só com aquela aba aberta, e as configurações de um jogo em execução têm prioridade.
 
 **Ele envia alguma coisa para um servidor?**
-Não. Não há contas nem telemetria. Ele se conecta ao GitHub em dois casos: ao iniciar ou ao abrir a janela, para verificar se há versão nova (no máximo uma vez por dia; dá para desativar na aba Sobre), e quando você clica em Atualizar, para buscar a lista de versões e o instalador. A parte que desenha a tela é feita de um jeito que não consegue nem consultar um nome de host. Cada versão é verificada antes de ser publicada: um script inicia o programa e falha se algo que ele solicita, ou algum socket que ele mantém aberto, apontar para fora do seu PC (a verificação roda sem a consulta de nova versão e sem a conexão com jogos). A 1.1.1 passou, tanto a partir do código-fonte quanto já compilada. Para o modo Xbox 360, o Hapticlink olha apenas se a janela do app Xbox está em primeiro plano e se esse app tem sockets de rede abertos; não lê nada do que trafega por eles e não envia nada.
+Não. Não há contas nem telemetria. Ele se conecta ao GitHub em dois casos: ao iniciar ou ao abrir a janela, para verificar se há versão nova (no máximo uma vez por dia; dá para desativar na aba Sobre), e quando você clica em Atualizar, para buscar a lista de versões e o instalador. A parte que desenha a tela é feita de um jeito que não consegue nem consultar um nome de host. Cada versão é verificada antes de ser publicada: um script inicia o programa e falha se algo que ele solicita, ou algum socket que ele mantém aberto, apontar para fora do seu PC (a verificação roda sem a consulta de nova versão e sem a conexão com jogos). Tanto o código-fonte quanto a versão distribuída do Hapticlink 1.2.0 passaram nessa verificação. Para o modo Xbox 360, o Hapticlink olha apenas se a janela do app Xbox está em primeiro plano e se esse app tem sockets de rede abertos; não lê nada do que trafega por eles e não envia nada.
 
 ## Contato
 
